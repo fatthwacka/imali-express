@@ -103,15 +103,15 @@ export default function Home() {
               </h3>
               <ul className="space-y-3 mb-6">
                 <li className="flex items-start gap-3">
-                  <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
+                  <span className="text-[#e22525] text-lg mt-0.5">&#10003;</span>
                   <span className="text-white">Valid South African ID or Smart Card</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
+                  <span className="text-[#e22525] text-lg mt-0.5">&#10003;</span>
                   <span className="text-white">Proof of address required</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
+                  <span className="text-[#e22525] text-lg mt-0.5">&#10003;</span>
                   <span className="text-white">Ready to send cash in minutes</span>
                 </li>
               </ul>
@@ -119,14 +119,14 @@ export default function Home() {
                 href="https://linktr.ee/imaliexpressremit"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-[#e85d04] text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
+                className="inline-block bg-[#e22525] text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
               >
                 Get Started
               </a>
             </div>
 
             {/* Foreign Nationals */}
-            <div className="bg-[#e85d04]/80 backdrop-blur rounded-2xl p-8">
+            <div className="bg-[#e22525]/80 backdrop-blur rounded-2xl p-8">
               <h3 className="text-2xl font-bold mb-4 text-white">
                 Foreign Nationals
               </h3>
@@ -182,7 +182,7 @@ export default function Home() {
             </p>
             <div className="space-y-4">
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#e85d04] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
+                <div className="w-10 h-10 bg-[#e22525] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
                   1
                 </div>
                 <p className="text-white pt-1.5">
@@ -190,7 +190,7 @@ export default function Home() {
                 </p>
               </div>
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#e85d04] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
+                <div className="w-10 h-10 bg-[#e22525] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
                   2
                 </div>
                 <p className="text-white pt-1.5">
@@ -198,7 +198,7 @@ export default function Home() {
                 </p>
               </div>
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#e85d04] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
+                <div className="w-10 h-10 bg-[#e22525] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
                   3
                 </div>
                 <p className="text-white pt-1.5">
@@ -206,7 +206,7 @@ export default function Home() {
                 </p>
               </div>
               <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#e85d04] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
+                <div className="w-10 h-10 bg-[#e22525] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
                   4
                 </div>
                 <p className="text-white pt-1.5">
@@ -241,7 +241,7 @@ export default function Home() {
             <div className="space-y-4">
               <a
                 href="tel:+27600492952"
-                className="flex items-center gap-3 text-lg text-white hover:text-[#e85d04] transition-colors"
+                className="flex items-center gap-3 text-lg text-white hover:text-[#e22525] transition-colors"
               >
                 <svg
                   className="w-6 h-6"
@@ -260,7 +260,7 @@ export default function Home() {
               </a>
               <a
                 href="mailto:support@imaliexpress.co.za"
-                className="flex items-center gap-3 text-lg text-white hover:text-[#e85d04] transition-colors"
+                className="flex items-center gap-3 text-lg text-white hover:text-[#e22525] transition-colors"
               >
                 <svg
                   className="w-6 h-6"
