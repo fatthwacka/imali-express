@@ -204,30 +204,12 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Hero Banner repeat - on light pink */}
-      <section className="bg-[#e8c4c4]">
-        <Image
-          src="/images/hero-banner.png"
-          alt="Mali Yami - Keep Your Cash"
-          width={1640}
-          height={720}
-          className="w-full h-auto"
-        />
-      </section>
-
       {/* Support Section - contained card layout */}
       <section className="py-20 px-6 bg-gradient-to-b from-[#e8c4c4] to-[#003c77]">
-        <div className="max-w-5xl mx-auto bg-[#003c77] rounded-3xl overflow-hidden shadow-2xl">
-          <div className="grid md:grid-cols-2">
+        <div className="max-w-6xl mx-auto rounded-3xl overflow-hidden shadow-2xl">
+          <div className="grid md:grid-cols-2 min-h-[500px]">
             {/* Left side - text content */}
-            <div className="p-10 md:p-12 flex flex-col justify-center">
-              <Image
-                src="/images/logo-white.webp"
-                alt="iMali Express"
-                width={160}
-                height={40}
-                className="h-10 w-auto mb-6"
-              />
+            <div className="bg-[#003c77] p-10 md:p-12 flex flex-col justify-center">
               <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">
                 <span className="text-[#e22525]">Support</span> For Your
               </h2>
@@ -290,14 +272,14 @@ export default function Home() {
                 </a>
               </div>
             </div>
-            {/* Right side - app screenshot */}
-            <div className="bg-[#e22525] flex items-end justify-center p-6 md:p-0">
+            {/* Right side - app screenshot, large and overflowing */}
+            <div className="bg-[#e22525] relative flex items-center justify-center overflow-visible py-8 md:py-0">
               <Image
                 src="/images/support-image.webp"
                 alt="iMali Remit App Support"
-                width={500}
-                height={450}
-                className="w-full max-w-sm h-auto"
+                width={700}
+                height={630}
+                className="w-full md:w-[130%] max-w-none h-auto md:-mt-16 md:-mb-16 relative z-10"
               />
             </div>
           </div>
