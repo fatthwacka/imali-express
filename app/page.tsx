@@ -161,132 +161,145 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Got A Different Permit? - red to deep blue gradient */}
-      <section className="py-20 px-6 bg-gradient-to-b from-[#8b1a1a] to-[#1a1a4a]">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div className="flex justify-center">
-            <Image
-              src="/images/app-screenshot.png"
-              alt="iMali Remit App"
-              width={500}
-              height={500}
-              className="w-full max-w-sm h-auto"
-            />
-          </div>
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
-              Got A Different Permit?
-            </h2>
-            <p className="text-white/80 mb-6 text-lg">
-              Our four-step digital approval process makes it easy:
+      {/* Got A Different Permit? - 4 white cards in a row on light pink/red bg */}
+      <section className="py-20 px-6 bg-gradient-to-b from-[#8b1a1a] to-[#e8c4c4]">
+        <div className="max-w-6xl mx-auto text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold text-white">
+            Got A Different Permit?
+          </h2>
+        </div>
+        <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="bg-white rounded-2xl p-6 text-center shadow-md">
+            <div className="w-14 h-14 bg-[#e22525] text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+              1
+            </div>
+            <p className="text-gray-800 font-medium">
+              Upload your current documents in the app
             </p>
-            <div className="space-y-4">
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#e22525] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
-                  1
-                </div>
-                <p className="text-white pt-1.5">
-                  Upload your documents through the app
-                </p>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#e22525] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
-                  2
-                </div>
-                <p className="text-white pt-1.5">
-                  Our team reviews your application
-                </p>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#e22525] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
-                  3
-                </div>
-                <p className="text-white pt-1.5">
-                  Get approved quickly and securely
-                </p>
-              </div>
-              <div className="flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#e22525] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
-                  4
-                </div>
-                <p className="text-white pt-1.5">
-                  Start sending money to your loved ones
-                </p>
-              </div>
+          </div>
+          <div className="bg-white rounded-2xl p-6 text-center shadow-md">
+            <div className="w-14 h-14 bg-[#e22525] text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+              2
             </div>
+            <p className="text-gray-800 font-medium">
+              Let our expert support team review your profile
+            </p>
+          </div>
+          <div className="bg-white rounded-2xl p-6 text-center shadow-md">
+            <div className="w-14 h-14 bg-[#e22525] text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+              3
+            </div>
+            <p className="text-gray-800 font-medium">
+              Get approved from the comfort of your home
+            </p>
+          </div>
+          <div className="bg-white rounded-2xl p-6 text-center shadow-md">
+            <div className="w-14 h-14 bg-[#e22525] text-white rounded-full flex items-center justify-center text-2xl font-bold mx-auto mb-4">
+              4
+            </div>
+            <p className="text-gray-800 font-medium">
+              Start sending money safely
+            </p>
           </div>
         </div>
       </section>
 
-      {/* App Showcase - deep blue */}
-      <section className="py-16 px-6 bg-[#1a1a4a]">
-        <div className="max-w-3xl mx-auto flex justify-center">
-          <Image
-            src="/images/square-social.png"
-            alt="iMali Remit app showcase"
-            width={600}
-            height={600}
-            className="w-full max-w-lg h-auto rounded-2xl"
-          />
-        </div>
+      {/* Hero Banner repeat - on light pink */}
+      <section className="bg-[#e8c4c4]">
+        <Image
+          src="/images/hero-banner.png"
+          alt="Mali Yami - Keep Your Cash"
+          width={1640}
+          height={720}
+          className="w-full h-auto"
+        />
       </section>
 
-      {/* Support Section - deep blue to navy gradient */}
-      <section className="py-20 px-6 bg-gradient-to-b from-[#1a1a4a] to-[#003c77]">
-        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-8 text-white">
-              Support For Your Own Account
-            </h2>
-            <div className="space-y-4">
-              <a
-                href="tel:+27600492952"
-                className="flex items-center gap-3 text-lg text-white hover:text-[#e22525] transition-colors"
-              >
-                <svg
-                  className="w-6 h-6"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
+      {/* Support Section - contained card layout */}
+      <section className="py-20 px-6 bg-gradient-to-b from-[#e8c4c4] to-[#003c77]">
+        <div className="max-w-5xl mx-auto bg-[#003c77] rounded-3xl overflow-hidden shadow-2xl">
+          <div className="grid md:grid-cols-2">
+            {/* Left side - text content */}
+            <div className="p-10 md:p-12 flex flex-col justify-center">
+              <Image
+                src="/images/logo-white.webp"
+                alt="iMali Express"
+                width={160}
+                height={40}
+                className="h-10 w-auto mb-6"
+              />
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">
+                <span className="text-[#e22525]">Support</span> For Your
+              </h2>
+              <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+                Own Account
+              </h2>
+              <p className="text-white/80 mb-8 text-base">
+                You always have a dedicated support team on hand to help you
+                with whatever you need. Whether you need guidance through the
+                setup process or have questions about a transaction, reach out
+                to our team to start sending money.
+              </p>
+              <div className="space-y-3">
+                <a
+                  href="tel:+27600492952"
+                  className="flex items-center gap-3 bg-white rounded-full px-6 py-3 hover:bg-gray-100 transition-colors"
                 >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
-                  />
-                </svg>
-                +27 60 049 2952
-              </a>
-              <a
-                href="mailto:support@imaliexpress.co.za"
-                className="flex items-center gap-3 text-lg text-white hover:text-[#e22525] transition-colors"
-              >
-                <svg
-                  className="w-6 h-6"
-                  fill="none"
-                  stroke="currentColor"
-                  viewBox="0 0 24 24"
+                  <svg
+                    className="w-5 h-5 text-[#e22525]"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                    />
+                  </svg>
+                  <span className="text-gray-700">
+                    iMali Remit App Support -{" "}
+                    <strong className="text-[#e22525]">060 049 2952</strong>
+                  </span>
+                </a>
+                <a
+                  href="mailto:support@imaliexpress.co.za"
+                  className="flex items-center gap-3 bg-white rounded-full px-6 py-3 hover:bg-gray-100 transition-colors"
                 >
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
-                  />
-                </svg>
-                support@imaliexpress.co.za
-              </a>
+                  <svg
+                    className="w-5 h-5 text-[#e22525]"
+                    fill="none"
+                    stroke="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"
+                    />
+                  </svg>
+                  <span className="text-gray-700">
+                    <span className="text-[#e22525]">Fast</span> digital
+                    assistance -{" "}
+                    <strong className="text-[#e22525]">
+                      support@imaliexpress.co.za
+                    </strong>
+                  </span>
+                </a>
+              </div>
             </div>
-          </div>
-          <div className="flex justify-center">
-            <Image
-              src="/images/support-image.webp"
-              alt="Support"
-              width={500}
-              height={450}
-              className="w-full max-w-sm h-auto"
-            />
+            {/* Right side - app screenshot */}
+            <div className="bg-[#e22525] flex items-end justify-center p-6 md:p-0">
+              <Image
+                src="/images/support-image.webp"
+                alt="iMali Remit App Support"
+                width={500}
+                height={450}
+                className="w-full max-w-sm h-auto"
+              />
+            </div>
           </div>
         </div>
       </section>
