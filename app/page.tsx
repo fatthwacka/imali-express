@@ -3,76 +3,67 @@ import Image from "next/image";
 export default function Home() {
   return (
     <main className="min-h-screen">
-      {/* Header */}
-      <header className="bg-[#1a1a2e] text-white py-4 px-6 flex items-center justify-between">
-        <div className="flex items-center gap-3">
-          <Image
-            src="/images/icon.png"
-            alt="iMali Express"
-            width={40}
-            height={40}
-            className="h-10 w-10 rounded-lg"
-          />
-          <Image
-            src="/images/logo-white.webp"
-            alt="iMali Express"
-            width={160}
-            height={40}
-            className="h-8 w-auto"
-          />
-        </div>
-        <a
-          href="https://wa.me/27600492952"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-full text-sm font-medium transition-colors"
-        >
-          WhatsApp Us
-        </a>
-      </header>
-
-      {/* Hero Section */}
+      {/* Hero Banner - full bleed, no header */}
       <section className="relative">
         <Image
           src="/images/hero-banner.png"
-          alt="iMali Remit Banner"
+          alt="iMali Remit - Mali Yami - Keep Your Cash"
           width={1640}
           height={720}
           className="w-full h-auto"
           priority
         />
-        <div className="bg-[#1a1a2e] text-white py-16 px-6">
-          <div className="max-w-4xl mx-auto text-center">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
-              Download The iMali Remit App Today
-            </h1>
-            <p className="text-lg md:text-xl text-gray-300 mb-4 max-w-2xl mx-auto">
-              Mali Yami means taking care of your family and your future. We
-              believe in zero exclusion, so anyone can open an account today.
-            </p>
-            <p className="text-gray-400 mb-8 max-w-2xl mx-auto">
-              All you need is your SA ID, foreign passport, or permit to start
-              sending money instantly and safely to over 40 countries.
-            </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a
-                href="https://apps.apple.com/za/app/imali-express-remit/id6504567814"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-white text-[#1a1a2e] px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors"
-              >
-                Get it on App Store
-              </a>
-              <a
-                href="https://play.google.com/store/apps/details?id=za.co.cloudworks.imali"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="bg-[#e85d04] text-white px-8 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
-              >
-                Get it on Play Store
-              </a>
-            </div>
-          </div>
+      </section>
+
+      {/* App Store Buttons */}
+      <section className="bg-[#3d4a2e] py-6 px-6">
+        <div className="max-w-3xl mx-auto flex flex-col sm:flex-row gap-4 justify-center">
+          <a
+            href="https://apps.apple.com/za/app/imali-express-remit/id6504567814"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white/10 transition-colors text-center"
+          >
+            Get it on App Store
+          </a>
+          <a
+            href="https://play.google.com/store/apps/details?id=za.co.cloudworks.imali"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="border-2 border-white text-white px-8 py-3 rounded-full font-semibold hover:bg-white/10 transition-colors text-center"
+          >
+            Get it on Play Store
+          </a>
+        </div>
+      </section>
+
+      {/* Download CTA + Description */}
+      <section className="bg-[#3d4a2e] text-white py-16 px-6">
+        <div className="max-w-4xl mx-auto text-center">
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
+            Download The iMali Remit App Today
+          </h1>
+          <p className="text-lg md:text-xl text-gray-200 mb-4 max-w-3xl mx-auto">
+            Mali Yami means taking care of your family and your future. We
+            believe in <strong>zero exclusion</strong>, so anyone can open an
+            account today. All you need to get started is an SA ID, foreign
+            passport, or permit. Send your money home{" "}
+            <strong>instantly</strong> and <strong>safely</strong> with the
+            iMali Remit App. We make cross border payments to over 40 countries
+            easy and convenient.
+          </p>
+        </div>
+
+        {/* Flags */}
+        <div className="max-w-3xl mx-auto mt-10 text-center">
+          <Image
+            src="/images/flags.png"
+            alt="Supported countries"
+            width={800}
+            height={100}
+            className="w-full max-w-2xl mx-auto h-auto"
+          />
+          <p className="text-white text-lg mt-4">And 30+ more countries.</p>
         </div>
       </section>
 
@@ -81,31 +72,19 @@ export default function Home() {
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div>
             <h2 className="text-3xl md:text-4xl font-bold mb-6">
-              We Protect Your Hard Work
+              We Protect Your
+              <br />
+              <strong>Hard Work</strong>
             </h2>
-            <ul className="space-y-4 text-lg">
-              <li className="flex items-start gap-3">
-                <span className="text-[#e85d04] text-xl mt-0.5">&#10003;</span>
-                <span>South African Reserve Bank approved</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-[#e85d04] text-xl mt-0.5">&#10003;</span>
-                <span>Low-cost, fast transfers to 40+ countries</span>
-              </li>
-              <li className="flex items-start gap-3">
-                <span className="text-[#e85d04] text-xl mt-0.5">&#10003;</span>
-                <span>Fraud protection and full regulatory compliance</span>
-              </li>
-            </ul>
           </div>
-          <div className="flex justify-center">
-            <Image
-              src="/images/flags.png"
-              alt="Supported countries"
-              width={600}
-              height={400}
-              className="w-full max-w-md h-auto"
-            />
+          <div>
+            <p className="text-gray-700 text-lg">
+              <strong>Safe</strong>, <strong>secure</strong>, and{" "}
+              <strong>approved</strong> by the South African Reserve Bank,
+              iMali Express lets you send money <strong>fast</strong> at{" "}
+              <strong>low cost</strong> &ndash; so more of your wages go
+              straight to your family
+            </p>
           </div>
         </div>
       </section>
@@ -235,7 +214,7 @@ export default function Home() {
       </section>
 
       {/* App Showcase */}
-      <section className="py-16 px-6 bg-[#1a1a2e]">
+      <section className="py-16 px-6 bg-[#3d4a2e]">
         <div className="max-w-3xl mx-auto flex justify-center">
           <Image
             src="/images/square-social.png"
@@ -308,7 +287,7 @@ export default function Home() {
       </section>
 
       {/* Footer */}
-      <footer className="bg-[#1a1a2e] text-white py-8 px-6">
+      <footer className="bg-[#3d4a2e] text-white py-8 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <Image
             src="/images/logo-white.webp"
@@ -317,12 +296,29 @@ export default function Home() {
             height={35}
             className="h-8 w-auto mx-auto mb-4"
           />
-          <p className="text-gray-400 text-sm">
+          <p className="text-gray-300 text-sm">
             iMali Express (PTY) LTD. SARB approved cross-border remittance
             provider.
           </p>
         </div>
       </footer>
+
+      {/* Floating WhatsApp Button */}
+      <a
+        href="https://wa.me/27600492952"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="fixed bottom-6 right-6 z-50 bg-[#25d366] hover:bg-[#20bd5a] w-14 h-14 rounded-full flex items-center justify-center shadow-lg transition-colors"
+        aria-label="Chat on WhatsApp"
+      >
+        <svg
+          className="w-8 h-8 text-white"
+          fill="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+        </svg>
+      </a>
     </main>
   );
 }
