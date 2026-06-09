@@ -15,8 +15,8 @@ export default function Home() {
         />
       </section>
 
-      {/* App Store Buttons */}
-      <section className="bg-[#3d4a2e] py-6 px-6">
+      {/* App Store Buttons - solid blue */}
+      <section className="bg-[#003c77] py-6 px-6">
         <div className="max-w-3xl mx-auto flex flex-col sm:flex-row gap-4 justify-center">
           <a
             href="https://apps.apple.com/za/app/imali-express-remit/id6504567814"
@@ -37,20 +37,21 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Download CTA + Description */}
-      <section className="bg-[#3d4a2e] text-white py-16 px-6">
+      {/* Download CTA + Description - solid blue */}
+      <section className="bg-[#003c77] text-white py-16 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-6">
             Download The iMali Remit App Today
           </h1>
-          <p className="text-lg md:text-xl text-gray-200 mb-4 max-w-3xl mx-auto">
+          <p className="text-lg md:text-xl text-white/85 mb-4 max-w-3xl mx-auto">
             Mali Yami means taking care of your family and your future. We
-            believe in <strong>zero exclusion</strong>, so anyone can open an
-            account today. All you need to get started is an SA ID, foreign
-            passport, or permit. Send your money home{" "}
-            <strong>instantly</strong> and <strong>safely</strong> with the
-            iMali Remit App. We make cross border payments to over 40 countries
-            easy and convenient.
+            believe in <strong className="text-white">zero exclusion</strong>,
+            so anyone can open an account today. All you need to get started is
+            an SA ID, foreign passport, or permit. Send your money home{" "}
+            <strong className="text-white">instantly</strong> and{" "}
+            <strong className="text-white">safely</strong> with the iMali Remit
+            App. We make cross border payments to over 40 countries easy and
+            convenient.
           </p>
         </div>
 
@@ -67,49 +68,51 @@ export default function Home() {
         </div>
       </section>
 
-      {/* We Protect Your Hard Work */}
-      <section className="py-20 px-6 bg-white">
+      {/* We Protect Your Hard Work - blue to purple gradient */}
+      <section className="py-20 px-6 bg-gradient-to-b from-[#003c77] to-[#4a1942]">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">
+            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
               We Protect Your
               <br />
               <strong>Hard Work</strong>
             </h2>
           </div>
           <div>
-            <p className="text-gray-700 text-lg">
-              <strong>Safe</strong>, <strong>secure</strong>, and{" "}
-              <strong>approved</strong> by the South African Reserve Bank,
-              iMali Express lets you send money <strong>fast</strong> at{" "}
-              <strong>low cost</strong> &ndash; so more of your wages go
-              straight to your family
+            <p className="text-white/90 text-lg">
+              <strong className="text-white">Safe</strong>,{" "}
+              <strong className="text-white">secure</strong>, and{" "}
+              <strong className="text-white">approved</strong> by the South
+              African Reserve Bank, iMali Express lets you send money{" "}
+              <strong className="text-white">fast</strong> at{" "}
+              <strong className="text-white">low cost</strong> &ndash; so more
+              of your wages go straight to your family
             </p>
           </div>
         </div>
       </section>
 
-      {/* SA Residents & Foreign Nationals */}
-      <section className="py-20 px-6 bg-[#f5f7fa]">
+      {/* SA Residents & Foreign Nationals - purple to red gradient */}
+      <section className="py-20 px-6 bg-gradient-to-b from-[#4a1942] to-[#8b1a1a]">
         <div className="max-w-6xl mx-auto">
           <div className="grid md:grid-cols-2 gap-8">
             {/* SA Residents */}
-            <div className="bg-white rounded-2xl p-8 shadow-sm">
-              <h3 className="text-2xl font-bold mb-4">
+            <div className="bg-[#003c77]/80 backdrop-blur rounded-2xl p-8">
+              <h3 className="text-2xl font-bold mb-4 text-white">
                 South African Residents
               </h3>
               <ul className="space-y-3 mb-6">
                 <li className="flex items-start gap-3">
                   <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
-                  <span>Valid South African ID or Smart Card</span>
+                  <span className="text-white">Valid South African ID or Smart Card</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
-                  <span>Proof of address required</span>
+                  <span className="text-white">Proof of address required</span>
                 </li>
                 <li className="flex items-start gap-3">
                   <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
-                  <span>Ready to send cash in minutes</span>
+                  <span className="text-white">Ready to send cash in minutes</span>
                 </li>
               </ul>
               <a
@@ -123,31 +126,33 @@ export default function Home() {
             </div>
 
             {/* Foreign Nationals */}
-            <div className="bg-white rounded-2xl p-8 shadow-sm">
-              <h3 className="text-2xl font-bold mb-4">Foreign Nationals</h3>
+            <div className="bg-[#e85d04]/80 backdrop-blur rounded-2xl p-8">
+              <h3 className="text-2xl font-bold mb-4 text-white">
+                Foreign Nationals
+              </h3>
               <ul className="space-y-3 mb-6">
                 <li className="flex items-start gap-3">
-                  <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
-                  <span>Valid Foreign Passport</span>
+                  <span className="text-white text-lg mt-0.5">&#10003;</span>
+                  <span className="text-white">Valid Foreign Passport</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
-                  <span>Valid Work Permit</span>
+                  <span className="text-white text-lg mt-0.5">&#10003;</span>
+                  <span className="text-white">Valid Work Permit</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
-                  <span>Proof of address required</span>
+                  <span className="text-white text-lg mt-0.5">&#10003;</span>
+                  <span className="text-white">Proof of address required</span>
                 </li>
                 <li className="flex items-start gap-3">
-                  <span className="text-[#e85d04] text-lg mt-0.5">&#10003;</span>
-                  <span>Competitive rates on every transfer</span>
+                  <span className="text-white text-lg mt-0.5">&#10003;</span>
+                  <span className="text-white">Competitive rates on every transfer</span>
                 </li>
               </ul>
               <a
                 href="https://linktr.ee/imaliexpressremit"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-block bg-[#e85d04] text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
+                className="inline-block bg-[#003c77] text-white px-6 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
               >
                 Get Started
               </a>
@@ -156,8 +161,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Got A Different Permit? */}
-      <section className="py-20 px-6 bg-white">
+      {/* Got A Different Permit? - red to deep blue gradient */}
+      <section className="py-20 px-6 bg-gradient-to-b from-[#8b1a1a] to-[#1a1a4a]">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div className="flex justify-center">
             <Image
@@ -169,10 +174,10 @@ export default function Home() {
             />
           </div>
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-6">
+            <h2 className="text-3xl md:text-4xl font-bold mb-6 text-white">
               Got A Different Permit?
             </h2>
-            <p className="text-gray-600 mb-6 text-lg">
+            <p className="text-white/80 mb-6 text-lg">
               Our four-step digital approval process makes it easy:
             </p>
             <div className="space-y-4">
@@ -180,7 +185,7 @@ export default function Home() {
                 <div className="w-10 h-10 bg-[#e85d04] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
                   1
                 </div>
-                <p className="text-gray-700 pt-1.5">
+                <p className="text-white pt-1.5">
                   Upload your documents through the app
                 </p>
               </div>
@@ -188,7 +193,7 @@ export default function Home() {
                 <div className="w-10 h-10 bg-[#e85d04] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
                   2
                 </div>
-                <p className="text-gray-700 pt-1.5">
+                <p className="text-white pt-1.5">
                   Our team reviews your application
                 </p>
               </div>
@@ -196,7 +201,7 @@ export default function Home() {
                 <div className="w-10 h-10 bg-[#e85d04] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
                   3
                 </div>
-                <p className="text-gray-700 pt-1.5">
+                <p className="text-white pt-1.5">
                   Get approved quickly and securely
                 </p>
               </div>
@@ -204,7 +209,7 @@ export default function Home() {
                 <div className="w-10 h-10 bg-[#e85d04] text-white rounded-full flex items-center justify-center text-lg font-bold shrink-0">
                   4
                 </div>
-                <p className="text-gray-700 pt-1.5">
+                <p className="text-white pt-1.5">
                   Start sending money to your loved ones
                 </p>
               </div>
@@ -213,8 +218,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* App Showcase */}
-      <section className="py-16 px-6 bg-[#3d4a2e]">
+      {/* App Showcase - deep blue */}
+      <section className="py-16 px-6 bg-[#1a1a4a]">
         <div className="max-w-3xl mx-auto flex justify-center">
           <Image
             src="/images/square-social.png"
@@ -226,17 +231,17 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Support Section */}
-      <section className="py-20 px-6 bg-white">
+      {/* Support Section - deep blue to navy gradient */}
+      <section className="py-20 px-6 bg-gradient-to-b from-[#1a1a4a] to-[#003c77]">
         <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
           <div>
-            <h2 className="text-3xl md:text-4xl font-bold mb-8">
+            <h2 className="text-3xl md:text-4xl font-bold mb-8 text-white">
               Support For Your Own Account
             </h2>
             <div className="space-y-4">
               <a
                 href="tel:+27600492952"
-                className="flex items-center gap-3 text-lg hover:text-[#e85d04] transition-colors"
+                className="flex items-center gap-3 text-lg text-white hover:text-[#e85d04] transition-colors"
               >
                 <svg
                   className="w-6 h-6"
@@ -255,7 +260,7 @@ export default function Home() {
               </a>
               <a
                 href="mailto:support@imaliexpress.co.za"
-                className="flex items-center gap-3 text-lg hover:text-[#e85d04] transition-colors"
+                className="flex items-center gap-3 text-lg text-white hover:text-[#e85d04] transition-colors"
               >
                 <svg
                   className="w-6 h-6"
@@ -286,8 +291,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Footer */}
-      <footer className="bg-[#3d4a2e] text-white py-8 px-6">
+      {/* Footer - solid blue */}
+      <footer className="bg-[#003c77] text-white py-8 px-6">
         <div className="max-w-4xl mx-auto text-center">
           <Image
             src="/images/logo-white.webp"
@@ -296,7 +301,7 @@ export default function Home() {
             height={35}
             className="h-8 w-auto mx-auto mb-4"
           />
-          <p className="text-gray-300 text-sm">
+          <p className="text-white/60 text-sm">
             iMali Express (PTY) LTD. SARB approved cross-border remittance
             provider.
           </p>
